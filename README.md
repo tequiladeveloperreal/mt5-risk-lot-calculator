@@ -22,7 +22,7 @@ Gold-like example, 50,000 account, risk 0.20% (so 100), bid 2650.00, ask 2650.30
 ## Install
 
 ```bash
-git clone https://github.com/sebastiansocials31-lang/mt5-risk-lot-calculator
+git clone https://github.com/tequiladeveloperreal/mt5-risk-lot-calculator
 cd mt5-risk-lot-calculator
 pip install -e .            # the calculator alone, no dependencies
 pip install -e ".[mt5]"     # plus the MetaTrader5 package (Windows only)
