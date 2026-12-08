@@ -7,7 +7,7 @@ This takes about 15 minutes. Do it on a demo account.
 You need Python 3.9 or newer. On the Windows machine where MT5 runs:
 
 ```bash
-git clone https://github.com/sebastiansocials31-lang/mt5-risk-lot-calculator
+git clone https://github.com/tequiladeveloperreal/mt5-risk-lot-calculator
 cd mt5-risk-lot-calculator
 pip install -e ".[mt5]"
 ```
